@@ -1,0 +1,243 @@
+{"timestamp": "2026-04-24T00:26:01.701098Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:07.597470Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:11.090335Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:14.102373Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:18.633695Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:22.312294Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:27.494868Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:32.972701Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:35.771658Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:41.603650Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:44.626764Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:47.803493Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:50.006962Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:54.177204Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:26:59.024285Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:03.027730Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:08.213717Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:13.792940Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:15.895430Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:21.405626Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:25.681126Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:28.712796Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:30.916669Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:35.638336Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:37.815189Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:43.317603Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:47.265569Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:52.768215Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:27:55.195797Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:00.304499Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:04.403475Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:08.030855Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:11.254756Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:15.105562Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:19.054548Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:24.573236Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:27.838760Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:29.971116Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:34.865618Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:40.190224Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:46.147452Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:48.313018Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:52.833899Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:28:56.109593Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:01.403841Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:03.427214Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:09.349833Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:11.669192Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:15.518710Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:19.200408Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:22.705310Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:26.126460Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:28.548285Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:32.632133Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:37.807012Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:41.480049Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:43.652738Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:48.201863Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:52.617169Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:56.602977Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:29:59.529162Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:02.399557Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:07.171899Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:10.440381Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:13.342067Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:17.503741Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:22.730881Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:25.526377Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:31.126289Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:34.129618Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:37.868392Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:42.250721Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:46.568387Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:48.986592Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:54.039548Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:30:58.216986Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:04.176727Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:07.139152Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:12.663430Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:15.759342Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:19.326331Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:23.585657Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:27.818919Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:32.514268Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:38.073882Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:41.688767Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:45.527660Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:49.295937Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:54.395759Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:31:56.524522Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:36:04.397360Z", "level": "WARNING", "message": "Failed login attempt detected", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:36:24.968425Z", "level": "ERROR", "message": "Payment failed", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:36:24.974795Z", "level": "INFO", "message": "API data fetched successfully", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:20.709893Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:23.711169Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:26.712685Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:29.713943Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:32.715569Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:35.717065Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:38.718376Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:41.719766Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:44.720848Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:47.722356Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:50.723450Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:53.724490Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:56.726033Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:44:59.727109Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:02.728664Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:05.730192Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:08.731864Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:11.733351Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:14.734924Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:17.737018Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:20.738698Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:23.740525Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:26.741807Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:29.743389Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:32.744720Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:35.745993Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:38.747386Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:41.748824Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:44.750165Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:47.751645Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:50.753409Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:53.754608Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:56.756013Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:45:59.757327Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:02.758458Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:05.759697Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:08.761333Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:11.762833Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:14.764333Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:17.765902Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:20.766863Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:23.768217Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:26.769313Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:29.770404Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:32.771679Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:35.772859Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:38.774291Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:41.775752Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:44.776973Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:47.778031Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:50.778988Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:53.780059Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:56.781295Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:46:59.782783Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:02.784354Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:05.785892Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:08.787124Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:11.788863Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:14.790133Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:17.791433Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:20.792639Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:23.793929Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:26.795316Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:29.796744Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:32.797940Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:35.799222Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:38.800587Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:41.801698Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:44.803104Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:47.804460Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:50.805981Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:53.807099Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:56.808326Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:47:59.809765Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:02.811400Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:05.813520Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:08.814962Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:11.816562Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:14.818375Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:17.819745Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:20.821161Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:23.822384Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:26.823920Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:29.825440Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:32.826853Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:35.828095Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:38.829136Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:41.830579Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:44.831734Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:47.833215Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:50.834348Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:53.835752Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:56.837084Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:48:59.838390Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:02.839611Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:05.840839Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:08.842183Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:11.843021Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:14.844366Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:17.845371Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:20.846414Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:23.847772Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:26.849130Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:29.850335Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:32.851358Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:35.852387Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:38.853787Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:41.854856Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:44.856012Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:47.857130Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:50.858371Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:53.859454Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:56.861036Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:49:59.862325Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:02.863497Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:05.864834Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:08.866101Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:11.867465Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:14.868911Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:17.870313Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:20.871337Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:23.872691Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:26.873958Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:29.875199Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:32.876504Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:35.878020Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:38.879216Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:41.880852Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:44.881914Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:47.883237Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:50.884422Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:53.885777Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:56.886978Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:50:59.888433Z", "level": "WARNING", "message": "Rate limit approaching for user", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:02.889779Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:05.890970Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:08.892269Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:11.893799Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:14.895233Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:17.896552Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:20.897662Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:23.898888Z", "level": "INFO", "message": "User updated profile", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:26.900247Z", "level": "ERROR", "message": "Connection refused to payment gateway", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:29.901430Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:32.902587Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:35.903624Z", "level": "WARNING", "message": "Slow response from upstream service", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:38.905128Z", "level": "ERROR", "message": "404 Not Found: /missing-page", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:41.906624Z", "level": "CRITICAL", "message": "Unauthorized access attempt to admin console", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:44.907984Z", "level": "CRITICAL", "message": "Disk space critically low", "source": "AppServer", "module": "app_with_collector"}
+{"timestamp": "2026-04-24T00:51:47.909362Z", "level": "INFO", "message": "Item added to cart", "source": "AppServer", "module": "app_with_collector"}
